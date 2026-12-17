@@ -1,0 +1,27 @@
+<svg width="100%" viewBox="0 0 1200 108" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Verified Engineering Metrics Across Repositories">
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Tile 1 -->
+    <rect x="4" y="4" width="284" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+    <text x="26" y="38" fill="#38BDF8" font-size="24" font-weight="800">0.894 ROC-AUC</text>
+    <text x="26" y="61" fill="#E2E8F0" font-size="12.5" font-weight="600">68.2% Precision@1% Review Queue</text>
+    <text x="26" y="82" fill="#94A3B8" font-size="11.5">FraudSentinel AI · 590K txns · 59 tests</text>
+
+    <!-- Tile 2 -->
+    <rect x="306" y="4" width="284" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+    <text x="328" y="38" fill="#818CF8" font-size="24" font-weight="800">90.33% Accuracy</text>
+    <text x="328" y="61" fill="#E2E8F0" font-size="12.5" font-weight="600">73.02% Auto-Routed (ECE 0.0341)</text>
+    <text x="328" y="82" fill="#94A3B8" font-size="11.5">CFPB NLP Triage · 3.81M raw rows</text>
+
+    <!-- Tile 3 -->
+    <rect x="608" y="4" width="284" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+    <text x="630" y="38" fill="#34D399" font-size="24" font-weight="800">-36.2% RMSE</text>
+    <text x="630" y="61" fill="#E2E8F0" font-size="12.5" font-weight="600">12.59M Rows → MySQL Star Schema</text>
+    <text x="630" y="82" fill="#94A3B8" font-size="11.5">Demand Forecasting · Zero Leakage</text>
+
+    <!-- Tile 4 -->
+    <rect x="910" y="4" width="286" height="100" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.5" />
+    <text x="932" y="38" fill="#FBBF24" font-size="24" font-weight="800">Adaptive RAG</text>
+    <text x="932" y="61" fill="#E2E8F0" font-size="12.5" font-weight="600">Gemini + ChromaDB + PostgreSQL</text>
+    <text x="932" y="82" fill="#94A3B8" font-size="11.5">Project Altron · Crash-Safe Recovery</text>
+  </g>
+</svg>

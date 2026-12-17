@@ -1,0 +1,49 @@
+<svg width="100%" viewBox="0 0 1200 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Engineering Pillars: GenAI &amp; RAG Systems, Production ML &amp; Calibration, Data &amp; Analytics Engineering">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+  </defs>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Card 1: GenAI & RAG -->
+    <rect x="4" y="4" width="380" height="202" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="4" y="4" width="380" height="4" rx="2" fill="#38BDF8" />
+    <rect x="26" y="26" width="38" height="38" rx="10" fill="#0C4A6E" fill-opacity="0.6" stroke="#38BDF8" stroke-opacity="0.5" />
+    <text x="45" y="51" text-anchor="middle" fill="#38BDF8" font-size="18" font-weight="700">AI</text>
+    <text x="76" y="43" fill="#F8FAFC" font-size="16" font-weight="700">GenAI &amp; RAG Systems</text>
+    <text x="76" y="61" fill="#38BDF8" font-size="12" font-weight="600">LLM Apps · Vector Search · Resilience</text>
+
+    <text x="26" y="95" fill="#CBD5E1" font-size="13">• Role-scoped ChromaDB + Sentence Transformers</text>
+    <text x="26" y="119" fill="#CBD5E1" font-size="13">• Gemini API with retry, backoff &amp; fallback models</text>
+    <text x="26" y="143" fill="#CBD5E1" font-size="13">• Persist-first state &amp; structured JSON evaluation</text>
+    <text x="26" y="176" fill="#94A3B8" font-size="12" font-weight="600">Stack: FastAPI · LangChain · ChromaDB · PostgreSQL</text>
+
+    <!-- Card 2: Production ML & Calibration -->
+    <rect x="410" y="4" width="380" height="202" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="410" y="4" width="380" height="4" rx="2" fill="#818CF8" />
+    <rect x="432" y="26" width="38" height="38" rx="10" fill="#312E81" fill-opacity="0.6" stroke="#818CF8" stroke-opacity="0.5" />
+    <text x="451" y="51" text-anchor="middle" fill="#818CF8" font-size="18" font-weight="700">ML</text>
+    <text x="482" y="43" fill="#F8FAFC" font-size="16" font-weight="700">Applied ML &amp; Calibration</text>
+    <text x="482" y="61" fill="#818CF8" font-size="12" font-weight="600">Risk · NLP · Cost-Matrix Optimization</text>
+
+    <text x="432" y="95" fill="#CBD5E1" font-size="13">• Strict chronological splits (zero future leakage)</text>
+    <text x="432" y="119" fill="#CBD5E1" font-size="13">• Isotonic &amp; temperature calibration (ECE &lt; 0.035)</text>
+    <text x="432" y="143" fill="#CBD5E1" font-size="13">• TreeSHAP &amp; n-gram explainability for analysts</text>
+    <text x="432" y="176" fill="#94A3B8" font-size="12" font-weight="600">Stack: LightGBM · scikit-learn · SHAP · Pytest</text>
+
+    <!-- Card 3: Data Science & Analytics -->
+    <rect x="816" y="4" width="380" height="202" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5" />
+    <rect x="816" y="4" width="380" height="4" rx="2" fill="#34D399" />
+    <rect x="838" y="26" width="38" height="38" rx="10" fill="#064E3B" fill-opacity="0.6" stroke="#34D399" stroke-opacity="0.5" />
+    <text x="857" y="51" text-anchor="middle" fill="#34D399" font-size="18" font-weight="700">DS</text>
+    <text x="888" y="43" fill="#F8FAFC" font-size="16" font-weight="700">Data &amp; Decision Science</text>
+    <text x="888" y="61" fill="#34D399" font-size="12" font-weight="600">Forecasting · SQL ETL · Executive BI</text>
+
+    <text x="838" y="95" fill="#CBD5E1" font-size="13">• 12.59M+ row streaming ETL into MySQL star schemas</text>
+    <text x="838" y="119" fill="#CBD5E1" font-size="13">• Causal time-series features &amp; ERP break auditing</text>
+    <text x="838" y="143" fill="#CBD5E1" font-size="13">• Decision-ready Streamlit, Plotly &amp; Power BI apps</text>
+    <text x="838" y="176" fill="#94A3B8" font-size="12" font-weight="600">Stack: Python · MySQL · Docker · Streamlit · AWS</text>
+  </g>
+</svg>
