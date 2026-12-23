@@ -1,397 +1,321 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pranshu Pardeshi | AI / GenAI Engineer &amp; Data Scientist</title>
-  <meta name="description" content="Portfolio of Pranshu Pardeshi — AI / GenAI Engineer & Data Scientist building production RAG systems, calibrated ML & NLP engines, and scalable data pipelines." />
-  <style>
-    :root {
-      --bg: #070b14;
-      --surface: #0f172a;
-      --surface-2: #162036;
-      --border: #1e293b;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --cyan: #38bdf8;
-      --indigo: #818cf8;
-      --emerald: #34d399;
-      --amber: #fbbf24;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 35%),
-                  radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.08), transparent 35%),
-                  var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  <title>Pranshu Pardeshi — AI / GenAI Engineer &amp; Data Scientist</title>
+  <meta
+    name="description"
+    content="Portfolio of Pranshu Pardeshi — AI / GenAI Engineer & Data Scientist. Featuring Project Altron (Adaptive RAG), CFPB Triage Engine (Calibrated NLP), FraudSentinel AI (Live App), and Beverage Demand Forecasting."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
-    /* Nav */
-    header {
-      position: sticky; top: 0; z-index: 20;
-      backdrop-filter: blur(12px);
-      background: rgba(7, 11, 20, 0.8);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 64px;
-    }
-    .brand { font-weight: 800; font-size: 1.05rem; letter-spacing: -0.02em; }
-    .brand span { color: var(--cyan); }
-    .nav-links { display: flex; gap: 24px; font-size: 0.9rem; color: var(--muted); }
-    .nav-links a:hover { color: var(--text); }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
-    /* Hero */
-    .hero { padding: 72px 0 48px; }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.35);
-      color: #a7f3d0; font-size: 0.8rem; font-weight: 600;
-      margin-bottom: 20px;
-    }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); }
-    h1 {
-      font-size: clamp(2.2rem, 5vw, 3.4rem);
-      font-weight: 800; letter-spacing: -0.03em; line-height: 1.12;
-      margin-bottom: 14px;
-    }
-    .subtitle {
-      font-size: clamp(1.05rem, 2vw, 1.35rem);
-      color: var(--cyan); font-weight: 600; margin-bottom: 18px;
-    }
-    .lead { max-width: 720px; color: var(--muted); font-size: 1.04rem; margin-bottom: 28px; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-    .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 11px 18px; border-radius: 10px;
-      font-weight: 600; font-size: 0.92rem;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      transition: transform 0.15s ease, border-color 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-1px); border-color: var(--cyan); }
-    .btn-primary {
-      background: linear-gradient(135deg, #0284c7, #4f46e5);
-      border-color: transparent; color: #fff;
-    }
-
-    /* Metrics */
-    .metrics {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px; margin: 28px 0 56px;
-    }
-    .metric-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; padding: 20px;
-    }
-    .metric-val { font-size: 1.55rem; font-weight: 800; margin-bottom: 4px; }
-    .metric-label { font-size: 0.9rem; font-weight: 600; color: var(--text); }
-    .metric-sub { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
-
-    /* Sections */
-    section { padding: 36px 0; }
-    .section-head {
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end;
-      gap: 16px; margin-bottom: 24px;
-    }
-    h2 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
-    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filter-btn {
-      padding: 6px 14px; border-radius: 999px; cursor: pointer;
-      border: 1px solid var(--border); background: var(--surface);
-      color: var(--muted); font-size: 0.84rem; font-weight: 600;
-    }
-    .filter-btn.active { background: var(--cyan); color: #07101f; border-color: var(--cyan); }
-
-    /* Project Cards */
-    .grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 24px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      transition: border-color 0.2s ease, transform 0.2s ease;
-    }
-    .card:hover { border-color: #334155; transform: translateY(-2px); }
-    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-    .tag {
-      font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
-      padding: 4px 10px; border-radius: 6px;
-      background: var(--surface-2); color: var(--cyan);
-    }
-    .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
-    .card p { font-size: 0.91rem; color: var(--muted); margin-bottom: 14px; }
-    .highlights { list-style: none; margin-bottom: 16px; }
-    .highlights li {
-      font-size: 0.85rem; color: #cbd5e1;
-      padding-left: 14px; position: relative; margin-bottom: 5px;
-    }
-    .highlights li::before {
-      content: "▸"; position: absolute; left: 0; color: var(--emerald);
-    }
-    .stack-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-    .chip {
-      font-size: 0.75rem; padding: 3px 8px; border-radius: 6px;
-      background: rgba(148, 163, 184, 0.1); color: #cbd5e1;
-    }
-    .card-links { display: flex; gap: 14px; font-size: 0.88rem; font-weight: 600; color: var(--cyan); }
-    .card-links a:hover { text-decoration: underline; }
-
-    /* Stack */
-    .stack-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-    }
-    .stack-box {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 14px; padding: 20px;
-    }
-    .stack-box h3 { font-size: 1rem; margin-bottom: 10px; color: var(--cyan); }
-    .stack-box p { font-size: 0.88rem; color: var(--muted); }
-
-    footer {
-      border-top: 1px solid var(--border); margin-top: 48px; padding: 28px 0 40px;
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
-      font-size: 0.88rem; color: var(--muted);
-    }
-    .hidden { display: none; }
-  </style>
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">pranshu<span>.ai</span></a>
-      <nav class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#stack">Tech Stack</a>
-        <a href="https://github.com/pranshupardeshi0626" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:pranshuthakur0626@gmail.com">Contact</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Executive Header Shown Only When Printing / Exporting PDF -->
+  <div class="print-only-header">
+    <div>
+      <strong>Pranshu Pardeshi</strong> — AI / GenAI Engineer &amp; Data Scientist
+    </div>
+    <div class="mono">
+      pranshuthakur0626@gmail.com · github.com/pranshupardeshi0626
+    </div>
+  </div>
+
+  <!-- Minimal Executive Masthead -->
+  <header class="masthead" id="top">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand" aria-label="Pranshu Pardeshi Home">
+        <span class="brand-monogram" id="brandMonogram">PP</span>
+        <span class="brand-text">
+          <strong id="brandName">Pranshu Pardeshi</strong>
+          <small id="brandRole">AI / GenAI Engineer &amp; Data Scientist</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#work">Selected Systems</a>
+        <a href="#competencies">AI &amp; ML Stack</a>
+        <a href="#repositories">Codebase</a>
+        <a href="#contact">Interview</a>
       </nav>
+
+      <div class="masthead-actions">
+        <button
+          type="button"
+          class="btn-ghost"
+          id="printBriefBtn"
+          title="Save or print a clean 1-page executive brief"
+        >
+          1-Page Executive Brief
+        </button>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle light/dark theme"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="pill"><span class="dot"></span> Open to AI / GenAI Engineer &amp; Data Scientist Roles</div>
-      <h1>Pranshu Pardeshi</h1>
-      <div class="subtitle">AI / GenAI Engineer · Applied Machine Learning · Data Scientist</div>
-      <p class="lead">
-        I build production-grade RAG applications, calibrated fraud and NLP triage systems,
-        and zero-leakage forecasting pipelines — engineered end-to-end from SQL star schemas
-        and vector stores to Dockerized APIs and interactive decision dashboards.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/" target="_blank" rel="noopener">Launch Live Fraud AI Demo</a>
-        <a class="btn" href="https://github.com/pranshupardeshi0626" target="_blank" rel="noopener">GitHub Profile</a>
-        <a class="btn" href="mailto:pranshuthakur0626@gmail.com">pranshuthakur0626@gmail.com</a>
+  <main>
+    <!-- Hero: 5-Second Hiring Manager Overview -->
+    <section class="hero section-border" aria-labelledby="heroHeading">
+      <div class="container">
+        <div class="hero-meta-row">
+          <div class="availability-pill">
+            <span id="availabilityText">Open to AI / GenAI Engineer &amp; Applied ML Roles</span>
+          </div>
+          <span class="mono muted-label" id="locationText">India · Remote &amp; Relocation Ready</span>
+        </div>
+
+        <div class="hero-single">
+          <p class="hero-eyebrow mono">PRANSHU PARDESHI · AI / GENAI ENGINEER &amp; DATA SCIENTIST</p>
+          <h1 id="heroHeading" class="hero-title">
+            Fault-Tolerant <em>GenAI</em> &amp; Calibrated <em>Machine Learning.</em>
+          </h1>
+          <p class="hero-lead" id="heroSummary">
+            I engineer fault-tolerant GenAI applications and calibrated machine learning systems—from isolated ChromaDB RAG with multi-model Gemini failover and confidence-routed NLP triage to TreeSHAP fraud engines and 12.59M-row demand forecasting backed by 95+ automated pytest tests.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#work" class="btn-primary">
+              Inspect Top 4 AI Systems <span aria-hidden="true">↓</span>
+            </a>
+            <a
+              href="https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary"
+              id="heroDemoLink"
+            >
+              Launch Live Fraud App ↗
+            </a>
+            <button type="button" class="btn-outline" id="copyEmailHeroBtn">
+              Copy Email <span class="mono subtle-code" id="heroEmailText">pranshuthakur0626@gmail.com</span>
+            </button>
+            <a
+              href="https://github.com/pranshupardeshi0626"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+              id="heroGithubLink"
+            >
+              GitHub Profile ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- 4-Column Proof Strip -->
+        <div class="ledger-grid" id="proofStrip" aria-label="Key Technical Proof Points"></div>
       </div>
     </section>
 
-    <section class="metrics">
-      <div class="metric-card">
-        <div class="metric-val" style="color: var(--cyan);">0.894 ROC-AUC</div>
-        <div class="metric-label">68.2% Precision@1% Review</div>
-        <div class="metric-sub">FraudSentinel AI · 590K CNP transactions</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val" style="color: var(--indigo);">90.33% Accuracy</div>
-        <div class="metric-label">73.02% Auto-Routed (ECE 0.0341)</div>
-        <div class="metric-sub">CFPB NLP Triage · 3.81M raw rows</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val" style="color: var(--emerald);">-36.20% RMSE</div>
-        <div class="metric-label">12.59M Rows → MySQL Star Schema</div>
-        <div class="metric-sub">Iowa Demand ML · Zero-leakage CV</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val" style="color: var(--amber);">Adaptive RAG</div>
-        <div class="metric-label">Gemini + ChromaDB + PostgreSQL</div>
-        <div class="metric-sub">Project Altron · Crash-safe recovery</div>
+    <!-- 01 / Flagship AI, GenAI & ML Systems -->
+    <section id="work" class="section section-border" aria-labelledby="workHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono section-kicker">01 / PROOF OF EXECUTION</span>
+            <h2 id="workHeading" class="section-title">Flagship GenAI, NLP, Risk ML &amp; Forecasting Systems</h2>
+            <p class="section-subhead">
+              Leading with adaptive RAG and calibrated NLP triage, followed by real-time fraud detection and causal supply-chain demand forecasting.
+            </p>
+          </div>
+          <div class="track-tabs" id="trackTabs" role="tablist" aria-label="Filter projects by domain"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
       </div>
     </section>
 
-    <section id="projects">
-      <div class="section-head">
-        <h2>Featured Projects</h2>
-        <div class="filter-bar">
-          <button class="filter-btn active" data-filter="all">All (6)</button>
-          <button class="filter-btn" data-filter="genai">GenAI &amp; NLP</button>
-          <button class="filter-btn" data-filter="ml">Applied ML</button>
-          <button class="filter-btn" data-filter="analytics">Data Science &amp; BI</button>
+    <!-- 02 / AI & ML Technical Stack + Engineering Standards -->
+    <section id="competencies" class="section section-border" aria-labelledby="compHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono section-kicker">02 / TECHNICAL DEPTH &amp; ENGINEERING RIGOR</span>
+            <h2 id="compHeading" class="section-title">Built for Production AI, Risk &amp; Enterprise Scale</h2>
+          </div>
+          <p class="section-desc">
+            Every system emphasizes strict chronological splits, probability calibration, explainable attributions, and automated pytest verification.
+          </p>
         </div>
-      </div>
 
-      <div class="grid">
-        <article class="card" data-cat="genai">
-          <div>
-            <div class="card-top"><span class="tag">GenAI · RAG</span></div>
-            <h3>Project Altron — Adaptive AI Interviewer</h3>
-            <p>Builds a per-interview knowledge base from uploaded JDs/syllabi and dynamically adapts technical question difficulty based on candidate responses.</p>
-            <ul class="highlights">
-              <li>Persist-first PostgreSQL state for crash-safe session resume</li>
-              <li>Gemini API retry/backoff with automatic fallback model</li>
-              <li>Generates candidate evaluation &amp; interview quality audits</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">FastAPI</span><span class="chip">ChromaDB</span><span class="chip">Gemini</span><span class="chip">PostgreSQL</span><span class="chip">LangChain</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/pranshupardeshi0626/Project-Altron" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
+        <div class="three-col-grid" id="competenciesGrid"></div>
 
-        <article class="card" data-cat="ml">
-          <div>
-            <div class="card-top"><span class="tag">Applied ML · Risk</span></div>
-            <h3>FraudSentinel AI (IEEE Fraud Detection)</h3>
-            <p>Production card-not-present payment fraud decisioning engine engineered around analyst capacity limits and dollar-expected loss.</p>
-            <ul class="highlights">
-              <li>0.894 ROC-AUC, 68.2% Precision@1%, 31.4% fraud $ saved @1%</li>
-              <li>Isotonic calibration (ECE 0.084 → 0.009) &amp; TreeSHAP codes</li>
-              <li>59 pytest tests, SQL layer, Docker &amp; AWS EC2 ready</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">LightGBM</span><span class="chip">SHAP</span><span class="chip">Docker</span><span class="chip">Streamlit</span><span class="chip">CI</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/" target="_blank" rel="noopener">Live Demo ↗</a>
-            <a href="https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="genai">
-          <div>
-            <div class="card-top"><span class="tag">NLP · Calibration</span></div>
-            <h3>CFPB Consumer Complaint Triage Engine</h3>
-            <p>Routes financial complaint narratives across 11 product lines with calibrated confidence thresholds and human-review escalation.</p>
-            <ul class="highlights">
-              <li>Processed 3.81M raw rows → 78,250 deduplicated narratives</li>
-              <li>Test: 81.56% accuracy, 0.7502 Macro-F1, 0.0341 ECE</li>
-              <li>90.33% accuracy on 73.02% auto-routed volume (PSI 0.0038)</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">TF-IDF</span><span class="chip">LogReg</span><span class="chip">Temp Scaling</span><span class="chip">Python</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/pranshupardeshi0626/cfpb-triage-engine" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="ml">
-          <div>
-            <div class="card-top"><span class="tag">Time-Series · SQL</span></div>
-            <h3>Iowa Beverage Demand Forecasting</h3>
-            <p>End-to-end weekly store-category bottle forecasting system with strict causal feature engineering and SQL star schema ETL.</p>
-            <ul class="highlights">
-              <li>Stream-cleaned 12.59M raw rows into MySQL 8.0 star schema</li>
-              <li>Isolated Aug 2016 ERP reporting break (~4.3x unit shift)</li>
-              <li>-36.20% RMSE &amp; -35.73% MAE over Naive baseline (7 tests)</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">MySQL 8.0</span><span class="chip">HistGB</span><span class="chip">SHAP</span><span class="chip">Streamlit</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/pranshupardeshi0626/Beverage-Demand-Forecasting" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="analytics">
-          <div>
-            <div class="card-top"><span class="tag">Data Science · 1M Rows</span></div>
-            <h3>Airline Delay Intelligence Analytics</h3>
-            <p>Config-driven pipeline and interactive Streamlit control tower analyzing 1M 2024 US flights across 15 carriers and 6,588 routes.</p>
-            <ul class="highlights">
-              <li>28 interactive Plotly charts &amp; 95% confidence benchmarking</li>
-              <li>Explicit outlier policy &amp; auto-generated Markdown insights</li>
-              <li>31 automated pytest tests including headless UI verification</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">Pandas</span><span class="chip">Parquet</span><span class="chip">Plotly</span><span class="chip">Pytest</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/pranshupardeshi0626/Airline-Delay-Intelligence-Analytics" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
-
-        <article class="card" data-cat="analytics">
-          <div>
-            <div class="card-top"><span class="tag">Operations Analytics</span></div>
-            <h3>Supply Chain Cost Leakage Dashboard</h3>
-            <p>7-page Streamlit &amp; Plotly diagnostic over 100,000 FMCG purchase orders (₹15,438 Cr order value) pinpointing OTIF &amp; cost drivers.</p>
-            <ul class="highlights">
-              <li>Quantified ₹59.8 Cr air-freight premium vs Road equivalent</li>
-              <li>Identified ₹45.9 Cr excess holding cost from overstocking</li>
-              <li>Interactive Air-to-Road simulator &amp; supplier risk scoring</li>
-            </ul>
-            <div class="stack-row">
-              <span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Plotly</span><span class="chip">Pytest</span>
-            </div>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/pranshupardeshi0626/Supply-Chain-Cost-Leakage-Analysis" target="_blank" rel="noopener">GitHub Repo →</a>
-          </div>
-        </article>
+        <div class="standards-strip" id="standardsGrid" aria-label="Engineering Standards"></div>
       </div>
     </section>
 
-    <section id="stack">
-      <div class="section-head">
-        <h2>Core Technical Stack</h2>
-      </div>
-      <div class="stack-grid">
-        <div class="stack-box">
-          <h3>GenAI &amp; NLP</h3>
-          <p>Google Gemini API, RAG Architecture, ChromaDB, Sentence Transformers, LangChain Splitters, TF-IDF, Temperature Scaling</p>
+    <!-- 03 / Ordered GitHub Repository Index -->
+    <section id="repositories" class="section section-border" aria-labelledby="reposHeading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono section-kicker">03 / VERIFIED CODEBASE</span>
+            <h2 id="reposHeading" class="section-title">Complete Engineering &amp; Analytics Archive</h2>
+            <p class="section-subhead">
+              Prioritized by AI/GenAI and ML engineering relevance—synced live with GitHub.
+            </p>
+          </div>
+          <div class="repos-header-right">
+            <span class="mono gh-api-status" id="ghApiStatus">Syncing @pranshupardeshi0626…</span>
+            <select id="repoFilterSelect" class="select-input" aria-label="Filter repositories by category">
+              <option value="all">All Categories (16)</option>
+              <option value="ai-ml">Top AI, GenAI &amp; ML</option>
+              <option value="ds-eda">Large-Scale DS &amp; EDA</option>
+              <option value="sql">SQL Analytics</option>
+              <option value="rest">BI &amp; Other</option>
+            </select>
+          </div>
         </div>
-        <div class="stack-box">
-          <h3>Machine Learning</h3>
-          <p>LightGBM, scikit-learn, HistGradientBoosting, Isotonic Calibration, Cost-Matrix Optimization, TreeSHAP, TimeSeriesSplit</p>
-        </div>
-        <div class="stack-box">
-          <h3>Data &amp; Backend</h3>
-          <p>Python, FastAPI, PostgreSQL, MySQL 8.0 (Star Schema &amp; CTEs), Pandas, Parquet, SQLAlchemy, Pytest, CI/CD</p>
-        </div>
-        <div class="stack-box">
-          <h3>Apps &amp; Cloud</h3>
-          <p>Streamlit, Plotly, Power BI, Docker (Multi-stage), AWS EC2, GitHub Actions</p>
+
+        <div class="repo-ledger" id="repoLedger"></div>
+
+        <div class="repos-toggle-wrap">
+          <button type="button" class="btn-outline hidden" id="toggleAllReposBtn">
+            Expand Full Archive
+          </button>
         </div>
       </div>
     </section>
 
-    <footer>
-      <span>© 2026 Pranshu Pardeshi · AI / GenAI Engineer &amp; Data Scientist</span>
-      <span><a href="https://github.com/pranshupardeshi0626">github.com/pranshupardeshi0626</a> · <a href="mailto:pranshuthakur0626@gmail.com">pranshuthakur0626@gmail.com</a></span>
-    </footer>
+    <!-- 04 / Direct Hiring Contact -->
+    <section id="contact" class="section" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-left">
+            <span class="mono section-kicker">04 / INTERVIEW &amp; WALKTHROUGH</span>
+            <h2 id="contactHeading" class="contact-title">
+              Ready to defend every <em>architecture, metric,</em> and <em>line of code</em> live.
+            </h2>
+            <p class="contact-desc">
+              Targeting AI / GenAI Engineer, Applied ML Engineer, and Data Scientist roles. Happy to walk through Project Altron, the CFPB Triage Engine, FraudSentinel AI, or Demand Forecasting live.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                class="btn-primary"
+                href="mailto:pranshuthakur0626@gmail.com?subject=AI%20%2F%20GenAI%20Engineer%20Opportunity%20%E2%80%94%20Interview%20Invite&body=Hi%20Pranshu%2C%0A%0AI%20reviewed%20your%20portfolio%20and%20would%20like%20to%20schedule%20a%20technical%20conversation."
+              >
+                Book Technical Intro / Email ↗
+              </a>
+              <button type="button" class="btn-secondary" id="copyEmailFooterBtn">
+                Copy Email Address
+              </button>
+              <button type="button" class="btn-outline" id="printBriefFooterBtn">
+                Save 1-Page Executive Brief
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-ledger">
+            <div class="ledger-row">
+              <span class="mono muted-label">Direct Email</span>
+              <a href="mailto:pranshuthakur0626@gmail.com" class="mono ledger-link">pranshuthakur0626@gmail.com</a>
+            </div>
+            <div class="ledger-row">
+              <span class="mono muted-label">GitHub</span>
+              <a
+                href="https://github.com/pranshupardeshi0626"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mono ledger-link"
+              >
+                github.com/pranshupardeshi0626 ↗
+              </a>
+            </div>
+            <div class="ledger-row">
+              <span class="mono muted-label">Live ML App</span>
+              <a
+                href="https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mono ledger-link"
+              >
+                FraudSentinel AI (Streamlit Cloud) ↗
+              </a>
+            </div>
+            <div class="ledger-row">
+              <span class="mono muted-label">Target Roles</span>
+              <span>AI / GenAI Engineer · Applied ML · Data Scientist</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
-    buttons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const filter = btn.dataset.filter;
-        cards.forEach(card => {
-          card.classList.toggle('hidden', filter !== 'all' && card.dataset.cat !== filter);
-        });
-      });
-    });
-  </script>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="mono">© <span id="currentYear"></span> Pranshu Pardeshi · AI / GenAI Engineer &amp; Data Scientist</span>
+      <div class="footer-links mono">
+        <a href="#top">Top ↑</a>
+        <a href="https://github.com/pranshupardeshi0626" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Architecture Modal -->
+  <div class="modal-backdrop hidden" id="caseModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <div>
+          <span class="mono section-kicker" id="modalMeta">CASE STUDY</span>
+          <h2 id="modalTitle" class="modal-title">Case Study Title</h2>
+          <p class="modal-subtitle" id="modalSubtitle"></p>
+        </div>
+        <button type="button" class="modal-close" id="closeCaseModal" aria-label="Close case study">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-block">
+          <h3 class="mono block-label">SYSTEM ARCHITECTURE PIPELINE</h3>
+          <div class="pipeline-diagram" id="modalPipeline"></div>
+        </div>
+
+        <div class="modal-block">
+          <h3 class="mono block-label">ENGINEERING DECISIONS &amp; TRADE-OFFS</h3>
+          <ul class="tradeoff-list" id="modalTradeoffs"></ul>
+        </div>
+
+        <div class="modal-stack-row" id="modalStack"></div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-links">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalRepoLink">
+            View Code on GitHub ↗
+          </a>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary hidden" id="modalDemoLink">
+            Open Live App ↗
+          </a>
+        </div>
+        <button type="button" class="btn-ghost" id="closeCaseModalFooter">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
