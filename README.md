@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/pranshupardeshi0626">
-  <img src="assets/hero-banner.svg" alt="Pranshu Pardeshi - AI / GenAI Engineer & Data Scientist" width="100%" />
+  <img src="assets/executive-banner.svg" alt="Pranshu Pardeshi - AI / GenAI Engineer & Data Scientist" width="100%" />
 </a>
 
 <br />
