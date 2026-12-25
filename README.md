@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/pranshupardeshi0626">
-  <img src="assets/executive-banner.svg" alt="Pranshu Pardeshi - AI / GenAI Engineer & Data Scientist" width="100%" />
+  <img src="assets/executive-banner-v2.svg" alt="Pranshu Pardeshi - AI / GenAI Engineer & Data Scientist" width="100%" />
 </a>
 
 <br />
@@ -9,7 +9,7 @@
 [![Live ML Demo](https://img.shields.io/badge/Live%20Demo-FraudSentinel%20AI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
 [![Portfolio](https://img.shields.io/badge/Web%20Portfolio-GitHub%20Pages-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://pranshupardeshi0626.github.io/pranshupardeshi0626/)
 [![Email](https://img.shields.io/badge/Email-pranshuthakur0626%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pranshuthakur0626@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-16%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranshupardeshi0626?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-18%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pranshupardeshi0626?tab=repositories)
 
 </div>
 
@@ -49,11 +49,39 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
   <tbody>
     <tr>
       <td>
+        <strong>🕵️ Consumer Voice Control Tower</strong><br />
+        <sub><em>Multi-Agent AI · LangGraph &amp; MCP</em></sub>
+      </td>
+      <td>
+        End-to-end complaint intelligence over <strong>14.3M Amazon reviews</strong> &amp; <strong>openFDA</strong> recalls using <strong>PostgreSQL 16 + pgvector</strong>, 3-agent <strong>LangGraph</strong> workflow, official <strong>MCP Server</strong>, FastAPI RBAC &amp; Docker Compose.
+      </td>
+      <td>
+        • 3-layer human-approval ticket gate<br />
+        • AST boundary &amp; pytest CI enforcement<br />
+        • <a href="https://github.com/pranshupardeshi0626/consumer-voice-agent"><strong>View Repo →</strong></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>💳 Agent Payment Guard</strong><br />
+        <sub><em>Agentic FinTech · RBI RAG &amp; MCP</em></sub>
+      </td>
+      <td>
+        Deterministic zero-LLM <strong>Payment Guard</strong> (<code>BLOCK/ASK/APPROVE</code>), official <strong>MCP Server</strong>, <strong>LangGraph</strong> Shopping &amp; Dispute agents (Gemini), and date-aware <strong>ChromaDB</strong> RAG over RBI circulars.
+      </td>
+      <td>
+        • 300-transaction evaluation harness<br />
+        • Exact PDF/page/clause RBI citations<br />
+        • <a href="https://github.com/pranshupardeshi0626/agent-payment-guard"><strong>View Repo →</strong></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
         <strong>🤖 Project Altron</strong><br />
         <sub><em>GenAI · Adaptive RAG Platform</em></sub>
       </td>
       <td>
-        Adaptive AI technical interviewer powered by <strong>Google Gemini API</strong> (with backoff &amp; fallback model), per-interview <strong>ChromaDB</strong> vector stores, <strong>Sentence Transformers</strong> (<code>all-MiniLM-L6-v2</code>), <strong>FastAPI</strong>, <strong>PostgreSQL</strong>, and <strong>Streamlit</strong>.
+        Adaptive AI technical interviewer powered by <strong>Google Gemini &amp; Amazon Bedrock</strong>, per-interview <strong>ChromaDB</strong> vector stores, <strong>Sentence Transformers</strong> (<code>all-MiniLM-L6-v2</code>), <strong>FastAPI</strong>, <strong>PostgreSQL</strong>, <strong>AWS ECS</strong> &amp; Streamlit.
       </td>
       <td>
         • Dynamic difficulty scaling by answer score<br />
@@ -155,10 +183,11 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🧠 GenAI, LLMs &amp; NLP</strong><br /><br />
+      <strong>🧠 GenAI, Agents &amp; NLP</strong><br /><br />
+      <img src="https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C?style=flat-square" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/MCP%20SDK-Tool%20Servers-0F172A?style=flat-square" alt="MCP SDK" />
       <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-      <img src="https://img.shields.io/badge/ChromaDB-RAG-FF6F00?style=flat-square" alt="ChromaDB" />
+      <img src="https://img.shields.io/badge/ChromaDB%20%26%20pgvector-RAG-FF6F00?style=flat-square" alt="ChromaDB and pgvector" />
       <img src="https://img.shields.io/badge/Sentence%20Transformers-Embeddings-6366F1?style=flat-square" alt="Sentence Transformers" />
       <img src="https://img.shields.io/badge/TF--IDF%20%26%20Calibration-NLP-0EA5E9?style=flat-square" alt="NLP" />
     </td>

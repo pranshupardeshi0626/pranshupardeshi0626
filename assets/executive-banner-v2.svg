@@ -1,0 +1,83 @@
+<svg width="100%" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pranshu Pardeshi — AI / GenAI Engineer and Data Scientist">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1C" />
+      <stop offset="60%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131C31" />
+    </linearGradient>
+    <radialGradient id="softGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 60) rotate(90) scale(240 420)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentRule" x1="60" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Executive Surface (No connecting dots, no noisy grid) -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#softGlow)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Subtle Left Vertical Accent Bar -->
+  <rect x="36" y="42" width="4" height="236" rx="2" fill="url(#accentRule)" opacity="0.85" />
+
+  <!-- Left Column: Recruiter-First Identity -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <rect x="60" y="40" width="332" height="28" rx="14" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
+    <text x="226" y="58.5" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700" letter-spacing="0.8">OPEN TO AI / GENAI &amp; APPLIED ML ROLES</text>
+
+    <text x="60" y="114" fill="#F8FAFC" font-size="44" font-weight="800" letter-spacing="-0.8">Pranshu Pardeshi</text>
+    <text x="60" y="148" fill="#60A5FA" font-size="19.5" font-weight="600" letter-spacing="0.15">AI / GenAI Engineer  ·  Agents &amp; MCP  ·  Data Scientist</text>
+
+    <rect x="60" y="168" width="480" height="2" rx="1" fill="url(#accentRule)" opacity="0.75" />
+
+    <text x="60" y="200" fill="#CBD5E1" font-size="15" font-weight="400">Building guarded LangGraph + MCP agents, fault-tolerant RAG platforms,</text>
+    <text x="60" y="224" fill="#CBD5E1" font-size="15" font-weight="400">and calibrated ML &amp; forecasting systems — verified by 95+ automated tests.</text>
+
+    <rect x="60" y="250" width="136" height="28" rx="6" fill="#172033" stroke="#28354D" stroke-width="1" />
+    <text x="128" y="268" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600">LangGraph &amp; MCP</text>
+
+    <rect x="206" y="250" width="128" height="28" rx="6" fill="#172033" stroke="#28354D" stroke-width="1" />
+    <text x="270" y="268" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600">RAG &amp; Guardrails</text>
+
+    <rect x="344" y="250" width="136" height="28" rx="6" fill="#172033" stroke="#28354D" stroke-width="1" />
+    <text x="412" y="268" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600">Calibrated Risk ML</text>
+
+    <rect x="490" y="250" width="144" height="28" rx="6" fill="#172033" stroke="#28354D" stroke-width="1" />
+    <text x="562" y="268" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600">FastAPI · Docker · SQL</text>
+  </g>
+
+  <!-- Right Column: 2x2 Executive Proof Scorecard -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Card 1: Consumer Voice Agent -->
+    <rect x="692" y="42" width="224" height="110" rx="12" fill="#11192C" stroke="#23304A" stroke-width="1.2" />
+    <text x="710" y="66" fill="#60A5FA" font-size="10.5" font-weight="700" letter-spacing="0.8">01 · MULTI-AGENT AI</text>
+    <text x="710" y="94" fill="#F8FAFC" font-size="17" font-weight="700">Consumer Voice</text>
+    <text x="710" y="117" fill="#94A3B8" font-size="12" font-weight="500">14.3M Reviews · pgvector</text>
+    <text x="710" y="135" fill="#94A3B8" font-size="12" font-weight="500">LangGraph + MCP · 3-Gate</text>
+
+    <!-- Card 2: Agent Payment Guard -->
+    <rect x="932" y="42" width="228" height="110" rx="12" fill="#11192C" stroke="#23304A" stroke-width="1.2" />
+    <text x="950" y="66" fill="#60A5FA" font-size="10.5" font-weight="700" letter-spacing="0.8">02 · AGENTIC SAFETY</text>
+    <text x="950" y="94" fill="#F8FAFC" font-size="17" font-weight="700">Payment Guard</text>
+    <text x="950" y="117" fill="#94A3B8" font-size="12" font-weight="500">Zero-LLM Rules + MCP</text>
+    <text x="950" y="135" fill="#94A3B8" font-size="12" font-weight="500">Date-Aware RBI RAG · Eval</text>
+
+    <!-- Card 3: Altron & CFPB -->
+    <rect x="692" y="168" width="224" height="110" rx="12" fill="#11192C" stroke="#23304A" stroke-width="1.2" />
+    <text x="710" y="192" fill="#34D399" font-size="10.5" font-weight="700" letter-spacing="0.8">03 · GENAI &amp; NLP</text>
+    <text x="710" y="220" fill="#F8FAFC" font-size="17" font-weight="700">Altron &amp; CFPB</text>
+    <text x="710" y="243" fill="#94A3B8" font-size="12" font-weight="500">Gemini/Bedrock RAG</text>
+    <text x="710" y="261" fill="#94A3B8" font-size="12" font-weight="500">90.33% Auto · ECE 0.0341</text>
+
+    <!-- Card 4: Fraud & Demand ML -->
+    <rect x="932" y="168" width="228" height="110" rx="12" fill="#11192C" stroke="#23304A" stroke-width="1.2" />
+    <text x="950" y="192" fill="#34D399" font-size="10.5" font-weight="700" letter-spacing="0.8">04 · RISK &amp; FORECAST</text>
+    <text x="950" y="220" fill="#F8FAFC" font-size="17" font-weight="700">0.894 AUC · -36% RMSE</text>
+    <text x="950" y="243" fill="#94A3B8" font-size="12" font-weight="500">FraudSentinel Live App</text>
+    <text x="950" y="261" fill="#94A3B8" font-size="12" font-weight="500">Polars + MySQL · TreeSHAP</text>
+  </g>
+</svg>

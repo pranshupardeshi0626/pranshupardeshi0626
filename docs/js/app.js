@@ -9,7 +9,7 @@
   if (!DATA) return;
 
   const state = {
-    activeTrack: "top4",
+    activeTrack: "top6",
     repoFilter: "all",
     showAllRepos: false,
     liveReposByName: {}
@@ -270,20 +270,13 @@
   }
 
   // Ordered Repository Index (synced with live GitHub stars/links)
-  function getCategoryBucket(rank) {
-    if (rank <= 4 || rank === 7) return "ai-ml";
-    if (rank === 5 || rank === 6 || rank === 10) return "ds-eda";
-    if (rank === 8 || rank === 9) return "sql";
-    return "rest";
-  }
-
   function buildOrderedRepoRows() {
     const rows = Object.entries(DATA.repoPriority).map(([name, info]) => {
       const live = state.liveReposByName[name];
       return {
         name,
         rank: info.rank,
-        bucket: getCategoryBucket(info.rank),
+        bucket: info.bucket || "rest",
         category: info.category,
         tone: info.tone || "neutral",
         summary: (live && live.description) || info.summary,
