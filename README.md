@@ -33,15 +33,7 @@ M.Sc. Data Science & AI, BITS Pilani (Online) · B.C.A. · India, open to remote
 
 [GitHub Repo](https://github.com/pranshupardeshi0626/cfpb-triage-engine) | [Architecture](https://github.com/pranshupardeshi0626/cfpb-triage-engine#how-it-works) | [Results](https://github.com/pranshupardeshi0626/cfpb-triage-engine#results)
 
-### 3. DataCo Late-Delivery Risk Prediction: End-to-End MLOps
-
-**Problem & outcome:** Flags orders at risk of late delivery so operations teams can act early. Built on about 180,000 rows, from data validation through to a served model.
-
-**Architecture:** `MySQL data contracts → leakage audit → Optuna + MLflow → calibrated model + SHAP → FastAPI → Streamlit`
-
-- **Key decision:** Strict leakage audits remove fields that would only be known after delivery, and calibration makes the risk scores usable as probabilities.
-
-### 4. FraudSentinel AI: IEEE Fraud Detection
+### 3. FraudSentinel AI: IEEE Fraud Detection
 
 **Problem & outcome:** Ranks card-not-present transactions for a limited review team. On 590,540 transactions, it reaches **0.894 ROC-AUC and 68.2% precision in the top 1% review queue**, against a 3.5% base fraud rate.
 
@@ -50,6 +42,16 @@ M.Sc. Data Science & AI, BITS Pilani (Online) · B.C.A. · India, open to remote
 - **Key decision:** Evaluated on future transactions at a fixed review capacity instead of a random split and a 0.5 cutoff, so the metrics reflect how a fraud team works.
 
 [Live Demo](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/) | [GitHub Repo](https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection) | [SQL Analytics](https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection/tree/main/sql)
+
+### 4. Beverage Demand Forecasting: Supply Chain ML
+
+**Problem & outcome:** Forecasts weekly bottle demand by store and category for the top 100 Iowa liquor retailers. Cuts **RMSE by 36.2%** against a last-week baseline on a 12-week holdout.
+
+**Architecture:** `12.59M raw rows → Polars cleaning → MySQL star schema → lagged features → HistGradientBoosting + SHAP → Streamlit`
+
+- **Key decision:** Every sales and price feature is shifted by at least one week, and automated tests check that changing future values never alters past features.
+
+[GitHub Repo](https://github.com/pranshupardeshi0626/Beverage-Demand-Forecasting) | [SQL Layer](https://github.com/pranshupardeshi0626/Beverage-Demand-Forecasting/tree/main/sql) | [Metrics](https://github.com/pranshupardeshi0626/Beverage-Demand-Forecasting/blob/main/reports/model_metrics.json)
 
 ### More agent work: LangGraph + MCP
 
