@@ -6,9 +6,9 @@
 
 <br />
 
-[![Live ML Demo](https://img.shields.io/badge/Live%20Demo-FraudSentinel%20AI-1F2A3D?style=flat-square&logo=streamlit&logoColor=white)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
-[![Email](https://img.shields.io/badge/Email-pranshuthakur0626%40gmail.com-1F2A3D?style=flat-square&logo=gmail&logoColor=white)](mailto:pranshuthakur0626@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-18%20Repositories-1F2A3D?style=flat-square&logo=github&logoColor=white)](https://github.com/pranshupardeshi0626?tab=repositories)
+[![Live Demo: FraudSentinel AI](assets/button-demo.svg)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
+[![Email: pranshuthakur0626@gmail.com](assets/button-email.svg)](mailto:pranshuthakur0626@gmail.com)
+[![GitHub: 18 Repositories](assets/button-github.svg)](https://github.com/pranshupardeshi0626?tab=repositories)
 
 </div>
 
@@ -203,7 +203,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
 
 Open to **AI / GenAI Engineer**, **Machine Learning Engineer**, and **Data Scientist** opportunities.
 
-[![Email Me](https://img.shields.io/badge/Email-pranshuthakur0626%40gmail.com-1F2A3D?style=flat-square&logo=gmail&logoColor=white)](mailto:pranshuthakur0626@gmail.com)
-[![Try Live FraudSentinel AI](https://img.shields.io/badge/Try%20Live%20App-FraudSentinel%20AI-1F2A3D?style=flat-square&logo=streamlit&logoColor=white)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
+[![Email: pranshuthakur0626@gmail.com](assets/button-email.svg)](mailto:pranshuthakur0626@gmail.com)
+[![Live Demo: FraudSentinel AI](assets/button-demo.svg)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
 
 </div>
