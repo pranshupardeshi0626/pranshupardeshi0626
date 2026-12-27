@@ -35,7 +35,7 @@
   --surface-muted: #191c25;
   --ink: #f4f3ef;
   --ink-secondary: #a1a1aa;
-  --ink-muted: #71717a;
+  --ink-muted: #8b8b96;
   --border: #232734;
   --border-strong: #353b4d;
   --accent: #60a5fa;
@@ -513,7 +513,7 @@ select {
 }
 
 .project-card.featured {
-  border-top: 2.5px solid var(--accent);
+  border-color: var(--border-strong);
 }
 
 .project-card:hover {
@@ -543,6 +543,7 @@ select {
   font-size: 11px;
   font-weight: 600;
   padding: 3px 9px;
+  white-space: nowrap;
   border-radius: 999px;
   background: var(--accent-soft);
   color: var(--accent);
@@ -577,7 +578,7 @@ select {
 }
 
 .project-title {
-  margin: 0 0 6px;
+  margin: 0 0 14px;
   font-size: 19.5px;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -612,7 +613,7 @@ select {
 .card-kpi-label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 9.5px;
+  font-size: 10.5px;
   letter-spacing: 0.05em;
   color: var(--ink-muted);
   margin-bottom: 2px;
@@ -847,7 +848,7 @@ select {
 
 .repo-row {
   display: grid;
-  grid-template-columns: 165px 1.2fr 1.8fr 110px;
+  grid-template-columns: 210px 1.1fr 1.8fr 100px;
   align-items: center;
   gap: 16px;
   padding: 14px 18px;
@@ -1116,6 +1117,18 @@ select {
   box-shadow: var(--shadow-lg);
 }
 
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
 /* ==========================================================================
    Responsive & Print
    ========================================================================== */
@@ -1153,6 +1166,9 @@ select {
 }
 
 @media (max-width: 640px) {
+  #printBriefBtn {
+    display: none;
+  }
   .section {
     padding: 50px 0;
   }

@@ -69,7 +69,6 @@
     $("availabilityText").textContent = profile.availability;
     $("locationText").textContent = profile.location;
     $("heroSummary").textContent = profile.summary;
-    $("heroEmailText").textContent = profile.email;
     $("heroGithubLink").href = profile.githubUrl;
     $("heroDemoLink").href = profile.liveFraudDemoUrl;
     $("currentYear").textContent = String(new Date().getFullYear());
@@ -127,7 +126,7 @@
       body.appendChild(top);
 
       body.appendChild(el("h3", "project-title", proj.title));
-      body.appendChild(el("p", "project-impact mono", proj.impact));
+      
 
       if (proj.kpis && proj.kpis.length) {
         const kpiRow = el("div", "card-kpis");
@@ -279,7 +278,7 @@
         bucket: info.bucket || "rest",
         category: info.category,
         tone: info.tone || "neutral",
-        summary: (live && live.description) || info.summary,
+        summary: info.summary,
         url: (live && live.html_url) || `${DATA.profile.githubUrl}/${name}`,
         language: (live && live.language) || "",
         stars: live ? live.stargazers_count || 0 : 0

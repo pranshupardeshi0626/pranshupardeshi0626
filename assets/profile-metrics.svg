@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" role="img" aria-label="0.894 ROC-AUC on FraudSentinel AI; 90.33% accuracy on 73.02% auto-routed CFPB complaints; 36.2% lower RMSE in demand forecasting; adaptive RAG in Project Altron">
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="286" height="134" rx="14" fill="#0F172A" stroke="#26344D" stroke-width="2"/>
+<text x="24" y="50" fill="#F8FAFC" font-size="29" font-weight="700" >0.894 ROC-AUC</text>
+<text x="24" y="83" fill="#B6C2D4" font-size="20" font-weight="400" >68.2% Precision@1%</text>
+<text x="24" y="113" fill="#7DB3FF" font-size="19" font-weight="600" >FraudSentinel AI</text>
+<rect x="305" y="1" width="286" height="134" rx="14" fill="#0F172A" stroke="#26344D" stroke-width="2"/>
+<text x="328" y="50" fill="#F8FAFC" font-size="29" font-weight="700" >90.33% accuracy</text>
+<text x="328" y="83" fill="#B6C2D4" font-size="20" font-weight="400" >73.02% auto-routed</text>
+<text x="328" y="113" fill="#7DB3FF" font-size="19" font-weight="600" >CFPB Triage Engine</text>
+<rect x="609" y="1" width="286" height="134" rx="14" fill="#0F172A" stroke="#26344D" stroke-width="2"/>
+<text x="632" y="50" fill="#F8FAFC" font-size="29" font-weight="700" >-36.2% RMSE</text>
+<text x="632" y="83" fill="#B6C2D4" font-size="20" font-weight="400" >12.59M raw rows</text>
+<text x="632" y="113" fill="#7DB3FF" font-size="19" font-weight="600" >Demand Forecasting</text>
+<rect x="913" y="1" width="286" height="134" rx="14" fill="#0F172A" stroke="#26344D" stroke-width="2"/>
+<text x="936" y="50" fill="#F8FAFC" font-size="29" font-weight="700" >Adaptive RAG</text>
+<text x="936" y="83" fill="#B6C2D4" font-size="20" font-weight="400" >Gemini + PostgreSQL</text>
+<text x="936" y="113" fill="#7DB3FF" font-size="19" font-weight="600" >Project Altron</text>
+</g>
+</svg>

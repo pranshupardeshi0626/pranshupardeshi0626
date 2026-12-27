@@ -32,7 +32,7 @@ window.PORTFOLIO_DATA = {
     {
       kicker: "02 · RAG & MULTI-CLOUD",
       metric: "Altron & Date-Aware RAG",
-      detail: "ChromaDB, pgvector + openFDA, RBI circular citations & Gemini/Bedrock"
+      detail: "PostgreSQL, pgvector & ChromaDB retrieval, RBI circular citations & Gemini/Bedrock"
     },
     {
       kicker: "03 · CALIBRATED ML & NLP",
@@ -146,38 +146,38 @@ window.PORTFOLIO_DATA = {
       featured: true,
       tracks: ["top6", "agents-genai", "all"],
       title: "Project Altron — Adaptive AI Interview Platform",
-      impact: "Per-role ChromaDB RAG · Gemini + Amazon Bedrock · Crash-safe PostgreSQL recovery",
+      impact: "Per-interview PostgreSQL RAG · Gemini + Amazon Bedrock · Crash-safe PostgreSQL recovery",
       kpis: [
         { label: "LLM BACKENDS", value: "Gemini + Bedrock" },
-        { label: "ADAPTIVE RULE", value: "Score >=80 / <50" },
+        { label: "ADAPTIVE RULE", value: "Score ≥80 / <50" },
         { label: "STATE SAFETY", value: "Persist-First DB" }
       ],
       bullets: [
         {
           label: "Isolated RAG",
-          text: "Ingests PDF/DOCX/TXT job descriptions and syllabi into isolated per-interview ChromaDB vector stores using Sentence Transformers (all-MiniLM-L6-v2) and FastAPI."
+          text: "Ingests PDF/DOCX/TXT job descriptions and syllabi into per-interview embeddings stored in PostgreSQL, using Sentence Transformers (all-MiniLM-L6-v2) and FastAPI."
         },
         {
           label: "Adaptive Scoring",
-          text: "Scores responses (0–100) with missing-concept feedback, raises difficulty on >=80 or lowers on <50, and prevents repeated questions across turns."
+          text: "Scores responses (0–100) with missing-concept feedback, raises difficulty on ≥80 or lowers on <50, and prevents repeated questions across turns."
         },
         {
           label: "Multi-Model Failover",
           text: "Saves answers to PostgreSQL before LLM calls (/resume recovery) and routes across Gemini & Amazon Bedrock with AWS ECS deployment support."
         }
       ],
-      pipelineShort: ["JD PDF/DOCX", "ChromaDB RAG", "Gemini / Bedrock", "PostgreSQL State"],
-      stack: ["Python 3.11+", "Google Gemini", "Amazon Bedrock", "ChromaDB", "FastAPI", "PostgreSQL", "AWS ECS"],
+      pipelineShort: ["JD PDF/DOCX", "PostgreSQL RAG", "Gemini / Bedrock", "PostgreSQL State"],
+      stack: ["Python 3.11+", "Google Gemini", "Amazon Bedrock", "Sentence Transformers", "FastAPI", "PostgreSQL", "AWS ECS"],
       repoUrl: "https://github.com/pranshupardeshi0626/Project-Altron",
       architecture: [
         { stage: "01 · Ingest", detail: "Parse PDF/DOCX/TXT JD & syllabus into semantic chunks" },
-        { stage: "02 · RAG Store", detail: "Embed via all-MiniLM-L6-v2 into isolated per-interview ChromaDB" },
+        { stage: "02 · RAG Store", detail: "Embed via all-MiniLM-L6-v2 into per-interview chunks in PostgreSQL" },
         { stage: "03 · Adaptive Loop", detail: "Structured 0–100 evaluation adjusting difficulty & blocking repeats" },
         { stage: "04 · Failover", detail: "PostgreSQL answer-first commits + Gemini/Bedrock cooldown routing" }
       ],
       tradeoffs: [
         "Committed candidate responses to PostgreSQL prior to calling LLMs so mid-interview API outages resume via POST /interviews/{id}/resume without data loss.",
-        "Isolated ChromaDB collections per interview session rather than sharing one index to prevent cross-role context leakage."
+        "Scoped embeddings to each interview in PostgreSQL rather than searching one shared index to prevent cross-role context leakage."
       ]
     },
     {
@@ -188,7 +188,7 @@ window.PORTFOLIO_DATA = {
       featured: true,
       tracks: ["top6", "agents-genai", "all"],
       title: "CFPB Consumer Complaint Triage Engine",
-      impact: "3.81M raw rows -> 78.2K narratives · Temp scaling (T=0.7269) · PSI 0.0038",
+      impact: "3.81M raw rows → 78.2K narratives · Temp scaling (T=0.7269) · PSI 0.0038",
       kpis: [
         { label: "AUTO-ACCURACY", value: "90.33% @ 73% Vol" },
         { label: "TEST CALIBRATED ECE", value: "0.0341" },
@@ -205,17 +205,17 @@ window.PORTFOLIO_DATA = {
         },
         {
           label: "Human-in-the-Loop",
-          text: "Auto-routes 73.02% of test complaints at 90.33% accuracy (>=0.70 confidence) and routes uncertain <0.70 cases to human analysts with top contributing n-grams."
+          text: "Auto-routes 73.02% of test complaints at 90.33% accuracy (≥0.70 confidence) and routes uncertain <0.70 cases to human analysts with top contributing n-grams."
         }
       ],
-      pipelineShort: ["3.81M Raw CSVs", "Time-Split TF-IDF", "Temp Scale (T=0.7269)", ">=0.70 Auto / HITL"],
+      pipelineShort: ["3.81M Raw CSVs", "Time-Split TF-IDF", "Temp Scale (T=0.7269)", "≥0.70 Auto / HITL"],
       stack: ["Python", "Scikit-learn", "TF-IDF (1-2g)", "Temperature Scaling", "Calibration ECE", "PSI Drift"],
       repoUrl: "https://github.com/pranshupardeshi0626/cfpb-triage-engine",
       architecture: [
-        { stage: "01 · Clean & Dedup", detail: "3.81M raw CFPB rows -> 78,250 deduplicated narratives" },
+        { stage: "01 · Clean & Dedup", detail: "3.81M raw CFPB rows → 78,250 deduplicated narratives" },
         { stage: "02 · Time Split", detail: "Chronological Mar–May Train (53.9K) / Jun Val (15.1K) / Jul Test (9.2K)" },
         { stage: "03 · Calibrate", detail: "TF-IDF + Balanced LogReg with 5-fold cross-fit Temp Scaling" },
-        { stage: "04 · Route", detail: ">=0.70 auto-route (90.33% acc) or human queue + n-gram drivers" }
+        { stage: "04 · Route", detail: "≥0.70 auto-route (90.33% acc) or human queue + n-gram drivers" }
       ],
       tradeoffs: [
         "Enforced strict chronological splits instead of random K-Fold so repeated campaign phrasing cannot leak across months.",
@@ -273,7 +273,7 @@ window.PORTFOLIO_DATA = {
       featured: true,
       tracks: ["top6", "ml-forecast", "all"],
       title: "Beverage Demand Forecasting System",
-      impact: "12.59M raw rows -> Polars & MySQL 8.0 · Causal HistGB · SHAP + Streamlit",
+      impact: "12.59M raw rows → Polars & MySQL 8.0 · Causal HistGB · SHAP + Streamlit",
       kpis: [
         { label: "RMSE VS NAIVE", value: "-36.20% (155.1)" },
         { label: "MAE VS NAIVE", value: "-35.73% (58.1)" },
@@ -282,11 +282,11 @@ window.PORTFOLIO_DATA = {
       bullets: [
         {
           label: "Polars & SQL ETL",
-          text: "Stream-cleaned 12.59M Iowa liquor rows with Polars into a MySQL 8.0 star schema (811,019 txns -> 117,795 weekly panel rows) and isolated an Aug 29, 2016 ERP shift (~4.3x)."
+          text: "Stream-cleaned 12.59M Iowa liquor rows with Polars into a MySQL 8.0 star schema (811,019 txns → 117,795 weekly panel rows) and isolated an Aug 29, 2016 ERP shift (~4.3x)."
         },
         {
           label: "Causal Forecasting",
-          text: "Engineered >=1-week shifted lags and WeekGroupedTimeSeriesSplit CV; HistGradientBoosting cut hold-out RMSE by 36.20% over Naive (t-1) and beat Seasonal Naive by 30.04% MAE."
+          text: "Engineered ≥1-week shifted lags and WeekGroupedTimeSeriesSplit CV; HistGradientBoosting cut hold-out RMSE by 36.20% over Naive (t-1) and beat Seasonal Naive by 30.04% MAE."
         },
         {
           label: "Replenishment UI",
@@ -297,14 +297,14 @@ window.PORTFOLIO_DATA = {
       stack: ["Python 3.13", "Polars", "MySQL 8.0", "HistGradientBoosting", "SHAP", "TimeSeriesSplit", "Streamlit"],
       repoUrl: "https://github.com/pranshupardeshi0626/Beverage-Demand-Forecasting",
       architecture: [
-        { stage: "01 · Polars & SQL", detail: "12.59M CSV rows -> Polars ETL -> MySQL 8.0 star schema (117.8K panel)" },
-        { stage: "02 · Audit", detail: "Isolated Aug 2016 ERP reporting shift (~9.7 -> ~2.2 bottles/line)" },
-        { stage: "03 · Forecast", detail: "Causal >=1w lags + HistGradientBoosting (-36.20% RMSE)" },
+        { stage: "01 · Polars & SQL", detail: "12.59M CSV rows → Polars ETL → MySQL 8.0 star schema (117.8K panel)" },
+        { stage: "02 · Audit", detail: "Isolated Aug 2016 ERP reporting shift (~9.7 → ~2.2 bottles/line)" },
+        { stage: "03 · Forecast", detail: "Causal ≥1w lags + HistGradientBoosting (-36.20% RMSE)" },
         { stage: "04 · Replenish", detail: "7 pytest leakage checks + Streamlit 84%–97.5% safety stock UI" }
       ],
       tradeoffs: [
         "Truncated pre-break distorted rows after uncovering the Aug 29, 2016 reporting shift so historical averages wouldn't corrupt future store forecasts.",
-        "Enforced strict >=1 week feature shifting verified by automated pytest assertions to eliminate subtle same-week price/promo leakage."
+        "Enforced strict ≥1 week feature shifting verified by automated pytest assertions to eliminate subtle same-week price/promo leakage."
       ]
     },
     {
@@ -389,7 +389,7 @@ window.PORTFOLIO_DATA = {
       items: [
         "Multi-agent orchestration with LangGraph (Investigator/Checker/Writer, Shopping & Dispute)",
         "Official MCP Python SDK (mcp 2.x) servers with human-approval gated tools",
-        "RAG over pgvector + ChromaDB (date-aware RBI circulars, openFDA & per-role JD isolation)",
+        "RAG over PostgreSQL, pgvector & ChromaDB (date-aware RBI circulars, openFDA & per-role JD isolation)",
         "Unified Gemini, OpenAI & Amazon Bedrock orchestration with failover cooldowns",
         "Crash-safe PostgreSQL persist-first state & 3-layer HITL approval gates"
       ]
@@ -439,11 +439,11 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  // Complete 18-repo archive ordered: Agents/GenAI -> Risk ML/Forecasting -> Large-Scale DS -> SQL -> BI & Rest
+  // Complete 18-repo archive ordered: Agents/GenAI → Risk ML/Forecasting → Large-Scale DS → SQL → BI & Rest
   repoPriority: {
     "consumer-voice-agent": { rank: 1, bucket: "agents-ai", category: "Agents · MCP · pgvector", tone: "cobalt", summary: "14.3M Amazon reviews + openFDA RAG, LangGraph 3-agent loop, MCP server & 3-layer approval gate." },
     "agent-payment-guard": { rank: 2, bucket: "agents-ai", category: "Agents · Guardrails", tone: "cobalt", summary: "Deterministic AI payment control, official MCP server, date-aware RBI RAG & 300-txn eval harness." },
-    "Project-Altron": { rank: 3, bucket: "agents-ai", category: "GenAI · RAG", tone: "cobalt", summary: "Adaptive AI Interviewer with isolated ChromaDB RAG, Gemini + Amazon Bedrock, FastAPI & PostgreSQL." },
+    "Project-Altron": { rank: 3, bucket: "agents-ai", category: "GenAI · RAG", tone: "cobalt", summary: "Adaptive AI Interviewer with per-interview PostgreSQL RAG, Gemini + Amazon Bedrock, FastAPI & PostgreSQL." },
     "cfpb-triage-engine": { rank: 4, bucket: "agents-ai", category: "NLP · Calibration", tone: "emerald", summary: "3.81M-row CFPB complaint router: TF-IDF + temp scaling (ECE 0.0341), 90.33% auto-acc & HITL queue." },
     "IEEE-Fraud-Detection": { rank: 5, bucket: "ml-forecast", category: "Risk ML · Live", tone: "emerald", summary: "LightGBM fraud engine (0.894 AUC, 68.2% P@1%, TreeSHAP, 59 pytest, Docker) + Live Streamlit App." },
     "Beverage-Demand-Forecasting": { rank: 6, bucket: "ml-forecast", category: "Forecasting · Polars", tone: "emerald", summary: "12.59M-row Polars + MySQL 8.0 star schema, causal HistGB (-36.20% RMSE), SHAP & Streamlit app." },
