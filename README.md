@@ -7,7 +7,7 @@
 <br />
 
 [![Email: pranshupardeshi78@gmail.com](assets/button-email.svg)](mailto:pranshupardeshi78@gmail.com)
-[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-a-p-a9b3a3271)
+[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-pardeshi/)
 [![GitHub: 18 Repositories](assets/button-github.svg)](https://github.com/pranshupardeshi0626?tab=repositories)
 
 </div>
@@ -204,6 +204,6 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
 Open to **AI / GenAI Engineer**, **Machine Learning Engineer**, and **Data Scientist** opportunities.
 
 [![Email: pranshupardeshi78@gmail.com](assets/button-email.svg)](mailto:pranshupardeshi78@gmail.com)
-[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-a-p-a9b3a3271)
+[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-pardeshi/)
 
 </div>
