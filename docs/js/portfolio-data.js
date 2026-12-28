@@ -1,11 +1,11 @@
 /**
  * Portfolio Data — AI / GenAI Engineer & Applied ML Scientist
  * Top 6 Showcase Order:
- * 01. Consumer Voice Control Tower (consumer-voice-agent: LangGraph + MCP + pgvector)
+ * 01. Consumer Voice Agent (consumer-voice-agent: LangGraph + MCP + pgvector)
  * 02. Agent Payment Guard (agent-payment-guard: Deterministic Rules + MCP + Date-Aware RBI RAG)
  * 03. Project Altron (Project-Altron: Adaptive RAG + Gemini & Bedrock)
  * 04. CFPB Consumer Complaint Triage Engine (cfpb-triage-engine: Calibrated NLP + HITL)
- * 05. FraudSentinel AI (IEEE-Fraud-Detection: Risk ML + TreeSHAP + Live App)
+ * 05. FraudSentinel AI (IEEE-Fraud-Detection: Risk ML + TreeSHAP)
  * 06. Beverage Demand Forecasting (Beverage-Demand-Forecasting: Polars + MySQL 8.0 + HistGB)
  */
 window.PORTFOLIO_DATA = {
@@ -17,17 +17,16 @@ window.PORTFOLIO_DATA = {
       "I engineer guarded multi-agent AI systems, Model Context Protocol (MCP) tool servers, and calibrated machine learning pipelines—spanning LangGraph + pgvector complaint intelligence, deterministic AI payment safety, adaptive RAG platforms, and 12.59M-row forecasting.",
     location: "India · Remote & Relocation Ready",
     availability: "Open to AI / GenAI Engineer & Applied ML Roles",
-    email: "pranshuthakur0626@gmail.com",
+    email: "pranshupardeshi78@gmail.com",
     githubUsername: "pranshupardeshi0626",
-    githubUrl: "https://github.com/pranshupardeshi0626",
-    liveFraudDemoUrl: "https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/"
+    githubUrl: "https://github.com/pranshupardeshi0626"
   },
 
   proofStrip: [
     {
       kicker: "01 · AGENTIC AI & MCP",
       metric: "LangGraph + MCP SDK",
-      detail: "3-agent Consumer Voice Tower (14.3M reviews) & zero-LLM Payment Guard"
+      detail: "3-agent Consumer Voice Agent (14.3M reviews) & zero-LLM Payment Guard"
     },
     {
       kicker: "02 · RAG & MULTI-CLOUD",
@@ -61,7 +60,7 @@ window.PORTFOLIO_DATA = {
       tierTone: "cobalt",
       featured: true,
       tracks: ["top6", "agents-genai", "all"],
-      title: "Consumer Voice Control Tower",
+      title: "Consumer Voice Agent",
       impact: "14.3M Amazon reviews · openFDA pgvector RAG · LangGraph + MCP · 3-layer approval gate",
       kpis: [
         { label: "DATA SCALE", value: "14.3M Reviews" },
@@ -230,7 +229,7 @@ window.PORTFOLIO_DATA = {
       featured: true,
       tracks: ["top6", "ml-forecast", "all"],
       title: "FraudSentinel AI — Payment Fraud Triage",
-      impact: "590,540 txns · Isotonic calibration · Cost-matrix · Live Streamlit App",
+      impact: "590,540 txns · Isotonic calibration · Cost-matrix · TreeSHAP",
       kpis: [
         { label: "ROC-AUC / P@1%", value: "0.894 / 68.2%" },
         { label: "FRAUD $ SAVED @1%", value: "31.4%" },
@@ -247,18 +246,17 @@ window.PORTFOLIO_DATA = {
         },
         {
           label: "Explainable & Live",
-          text: "Surfaces per-transaction TreeSHAP reason codes in a live Streamlit Cloud triage console, backed by 59 pytest tests, GitHub Actions CI, and Docker/AWS EC2 packaging."
+          text: "Surfaces per-transaction TreeSHAP reason codes in a Streamlit triage console, backed by 59 pytest tests, GitHub Actions CI, and Docker/AWS EC2 packaging."
         }
       ],
-      pipelineShort: ["590K Transactions", "LightGBM + Isotonic", "Cost-Matrix + TreeSHAP", "Live Cloud App"],
+      pipelineShort: ["590K Transactions", "LightGBM + Isotonic", "Cost-Matrix + TreeSHAP", "Streamlit App"],
       stack: ["Python", "LightGBM", "Isotonic Calibration", "TreeSHAP", "Cost-Matrix", "Docker", "AWS EC2", "Streamlit"],
       repoUrl: "https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection",
-      liveDemoUrl: "https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/",
       architecture: [
         { stage: "01 · Time Split", detail: "Strict chronological 70/15/15 split on 590,540 transactions" },
         { stage: "02 · Calibrate", detail: "LightGBM + out-of-fold isotonic probability calibration" },
         { stage: "03 · Govern", detail: "Expected-loss cost-matrix cutoffs + TreeSHAP reason codes" },
-        { stage: "04 · Deploy", detail: "59 pytest tests + CI + Docker/AWS EC2 + live Streamlit app" }
+        { stage: "04 · Deploy", detail: "59 pytest tests + CI + Docker/AWS EC2 + Streamlit app" }
       ],
       tradeoffs: [
         "Evaluated Precision@1% and fraud dollar savings under realistic analyst capacity constraints rather than relying on uncalibrated ROC-AUC alone.",
@@ -445,7 +443,7 @@ window.PORTFOLIO_DATA = {
     "agent-payment-guard": { rank: 2, bucket: "agents-ai", category: "Agents · Guardrails", tone: "cobalt", summary: "Deterministic AI payment control, official MCP server, date-aware RBI RAG & 300-txn eval harness." },
     "Project-Altron": { rank: 3, bucket: "agents-ai", category: "GenAI · RAG", tone: "cobalt", summary: "Adaptive AI Interviewer with per-interview PostgreSQL RAG, Gemini + Amazon Bedrock, FastAPI & PostgreSQL." },
     "cfpb-triage-engine": { rank: 4, bucket: "agents-ai", category: "NLP · Calibration", tone: "emerald", summary: "3.81M-row CFPB complaint router: TF-IDF + temp scaling (ECE 0.0341), 90.33% auto-acc & HITL queue." },
-    "IEEE-Fraud-Detection": { rank: 5, bucket: "ml-forecast", category: "Risk ML · Live", tone: "emerald", summary: "LightGBM fraud engine (0.894 AUC, 68.2% P@1%, TreeSHAP, 59 pytest, Docker) + Live Streamlit App." },
+    "IEEE-Fraud-Detection": { rank: 5, bucket: "ml-forecast", category: "Risk ML", tone: "emerald", summary: "LightGBM fraud engine (0.894 AUC, 68.2% P@1%, TreeSHAP, 59 pytest, Docker) + Streamlit app." },
     "Beverage-Demand-Forecasting": { rank: 6, bucket: "ml-forecast", category: "Forecasting · Polars", tone: "emerald", summary: "12.59M-row Polars + MySQL 8.0 star schema, causal HistGB (-36.20% RMSE), SHAP & Streamlit app." },
     "Airline-Delay-Intelligence-Analytics": { rank: 7, bucket: "ds-eda", category: "DS · 1M Rows", tone: "amber", summary: "Config-driven pipeline & 28 Plotly charts over 1M US flights with explicit outlier policy & 31 pytest tests." },
     "Supply-Chain-Cost-Leakage-Analysis": { rank: 8, bucket: "ds-eda", category: "Decision BI", tone: "amber", summary: "7-page Streamlit suite over 100K POs (₹15,438 Cr) isolating ₹59.8 Cr air-freight & ₹45.9 Cr holding waste." },

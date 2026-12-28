@@ -70,7 +70,6 @@
     $("locationText").textContent = profile.location;
     $("heroSummary").textContent = profile.summary;
     $("heroGithubLink").href = profile.githubUrl;
-    $("heroDemoLink").href = profile.liveFraudDemoUrl;
     $("currentYear").textContent = String(new Date().getFullYear());
 
     const strip = $("proofStrip");

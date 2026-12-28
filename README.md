@@ -6,8 +6,8 @@
 
 <br />
 
-[![Live Demo: FraudSentinel AI](assets/button-demo.svg)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
-[![Email: pranshuthakur0626@gmail.com](assets/button-email.svg)](mailto:pranshuthakur0626@gmail.com)
+[![Email: pranshupardeshi78@gmail.com](assets/button-email.svg)](mailto:pranshupardeshi78@gmail.com)
+[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-a-p-a9b3a3271)
 [![GitHub: 18 Repositories](assets/button-github.svg)](https://github.com/pranshupardeshi0626?tab=repositories)
 
 </div>
@@ -48,7 +48,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
   <tbody>
     <tr>
       <td>
-        <strong>Consumer Voice Control Tower</strong><br />
+        <strong>Consumer Voice Agent</strong><br />
         <sub><em>Multi-Agent AI · LangGraph &amp; MCP</em></sub>
       </td>
       <td>
@@ -90,20 +90,6 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
-        <strong>FraudSentinel AI</strong><br />
-        <sub><em>Applied ML · Payment Risk</em></sub>
-      </td>
-      <td>
-        End-to-end CNP fraud engine using <strong>LightGBM</strong>, strict chronological 70/15/15 split on 590,540 txns, <strong>Isotonic Calibration</strong>, financial <strong>Cost-Matrix</strong> routing, <strong>TreeSHAP</strong> reason codes, <strong>Docker</strong> &amp; CI.
-      </td>
-      <td>
-        • <strong>0.894 ROC-AUC</strong> · <strong>68.2% Precision@1%</strong><br />
-        • <strong>31.4% Fraud $ Saved at 1%</strong> · <strong>59 tests</strong><br />
-        • <a href="https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/"><strong>Live App</strong></a> · <a href="https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection"><strong>View Repo →</strong></a>
-      </td>
-    </tr>
-    <tr>
-      <td>
         <strong>CFPB Triage Engine</strong><br />
         <sub><em>NLP · Calibrated Routing</em></sub>
       </td>
@@ -114,6 +100,20 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
         • <strong>90.33% auto-accuracy</strong> on <strong>73.02%</strong> volume<br />
         • Test <strong>ECE 0.0341</strong> · PSI drift <strong>0.0038</strong><br />
         • <a href="https://github.com/pranshupardeshi0626/cfpb-triage-engine"><strong>View Repo →</strong></a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <strong>FraudSentinel AI</strong><br />
+        <sub><em>Applied ML · Payment Risk</em></sub>
+      </td>
+      <td>
+        End-to-end CNP fraud engine using <strong>LightGBM</strong>, strict chronological 70/15/15 split on 590,540 txns, <strong>Isotonic Calibration</strong>, financial <strong>Cost-Matrix</strong> routing, <strong>TreeSHAP</strong> reason codes, <strong>Docker</strong> &amp; CI.
+      </td>
+      <td>
+        • <strong>0.894 ROC-AUC</strong> · <strong>68.2% Precision@1%</strong><br />
+        • <strong>31.4% Fraud $ Saved at 1%</strong> · <strong>59 tests</strong><br />
+        • <a href="https://github.com/pranshupardeshi0626/IEEE-Fraud-Detection"><strong>View Repo →</strong></a>
       </td>
     </tr>
     <tr>
@@ -203,7 +203,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
 
 Open to **AI / GenAI Engineer**, **Machine Learning Engineer**, and **Data Scientist** opportunities.
 
-[![Email: pranshuthakur0626@gmail.com](assets/button-email.svg)](mailto:pranshuthakur0626@gmail.com)
-[![Live Demo: FraudSentinel AI](assets/button-demo.svg)](https://ieee-frauddetection-ppb863jp6bquxhsqkazaoj.streamlit.app/)
+[![Email: pranshupardeshi78@gmail.com](assets/button-email.svg)](mailto:pranshupardeshi78@gmail.com)
+[![LinkedIn: Pranshu Pardeshi](assets/button-linkedin.svg)](https://www.linkedin.com/in/pranshu-a-p-a9b3a3271)
 
 </div>
