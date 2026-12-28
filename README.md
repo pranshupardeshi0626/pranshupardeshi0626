@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/pranshupardeshi0626">
-  <img src="assets/profile-banner.svg" alt="Pranshu Pardeshi - AI / GenAI Engineer & Data Scientist" width="100%" />
+  <img src="assets/hero-gate.svg" alt="Pranshu Pardeshi, AI / GenAI Engineer & Data Scientist. I build AI that knows when to stop and ask." width="100%" />
 </a>
 
 <br />
@@ -14,23 +14,22 @@
 
 ---
 
-### About Me
+## The idea behind my work
 
-I am **Pranshu Pardeshi**, an **AI / GenAI Engineer & Data Scientist** focused on turning raw, messy enterprise data and LLM capabilities into **calibrated, testable, production-ready systems**.
+Most AI demos show what a model can do. I spend my time on the harder question: **what should it do when it is unsure, wrong or being tricked?** Each of these systems has a clear answer.
 
-Rather than stopping at static notebooks, my work emphasizes the engineering details that matter in real deployments:
-- **GenAI & RAG Reliability:** Role-scoped vector retrieval (`PostgreSQL`), structured LLM evaluation, model fallback routing, and crash-safe PostgreSQL state recovery.
-- **Zero-Leakage ML & Calibration:** Strict chronological train/val/test splits, isotonic & temperature probability calibration (`ECE < 0.035`), and financial cost-matrix optimization.
-- **Scale & Verification:** Streaming ETL over **12.59M+ rows** into normalized SQL star schemas, `TreeSHAP` / n-gram explainability, Dockerized APIs, and **95+ automated `pytest` tests** across projects.
-
-<div align="center">
-  <img src="assets/profile-metrics.svg" alt="Verified Project Metrics" width="100%" />
-</div>
+| System | Acts on its own when | Stops when |
+|---|---|---|
+| **Agent Payment Guard** | The order passes fixed spending rules | It costs over ₹1,000 (asks you) or breaks a rule (blocked, no override) |
+| **Consumer Voice Agent** | It is investigating and drafting | A ticket would be created: code and database both wait for human approval |
+| **Project Altron** | The model returns a valid score | The reply is unusable: the answer stays pending, and a score is never invented |
+| **CFPB Triage Engine** | It is at least 70% confident | Confidence is lower, or the complaint has high-risk wording: a person decides |
+| **FraudSentinel AI** | Fraud risk is under 5% (approve) or at least 50% (block) | Risk is in between: extra verification or an analyst review |
 
 <br />
 
 <div align="center">
-  <img src="assets/profile-pillars.svg" alt="Core Engineering Pillars" width="100%" />
+  <img src="assets/proof.svg" alt="Of 100 CFPB complaints, 66 are routed correctly, 7 wrongly and 27 go to a person. FraudSentinel AI: 0.894 ROC-AUC. Beverage Demand ML: 36.2% lower RMSE than a naive forecast. Consumer Voice Agent: 14.3M reviews." width="100%" />
 </div>
 
 ---
@@ -48,6 +47,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
   <tbody>
     <tr>
       <td>
+        <img src="assets/icons/voice.svg" alt="" width="40" height="40" /><br />
         <strong>Consumer Voice Agent</strong><br />
         <sub><em>Multi-Agent AI · LangGraph &amp; MCP</em></sub>
       </td>
@@ -62,6 +62,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/guard.svg" alt="" width="40" height="40" /><br />
         <strong>Agent Payment Guard</strong><br />
         <sub><em>Agentic FinTech · RBI RAG &amp; MCP</em></sub>
       </td>
@@ -76,6 +77,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/altron.svg" alt="" width="40" height="40" /><br />
         <strong>Project Altron</strong><br />
         <sub><em>GenAI · Adaptive RAG Platform</em></sub>
       </td>
@@ -90,6 +92,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/cfpb.svg" alt="" width="40" height="40" /><br />
         <strong>CFPB Triage Engine</strong><br />
         <sub><em>NLP · Calibrated Routing</em></sub>
       </td>
@@ -104,6 +107,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/fraud.svg" alt="" width="40" height="40" /><br />
         <strong>FraudSentinel AI</strong><br />
         <sub><em>Applied ML · Payment Risk</em></sub>
       </td>
@@ -118,6 +122,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/demand.svg" alt="" width="40" height="40" /><br />
         <strong>Beverage Demand ML</strong><br />
         <sub><em>Time-Series · SQL ETL</em></sub>
       </td>
@@ -132,6 +137,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/flight.svg" alt="" width="40" height="40" /><br />
         <strong>Airline Delay Intelligence</strong><br />
         <sub><em>Large-Scale Data Science</em></sub>
       </td>
@@ -146,6 +152,7 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
     </tr>
     <tr>
       <td>
+        <img src="assets/icons/supply.svg" alt="" width="40" height="40" /><br />
         <strong>Supply Chain Leakage</strong><br />
         <sub><em>Operations Analytics · BI</em></sub>
       </td>
@@ -179,12 +186,24 @@ Rather than stopping at static notebooks, my work emphasizes the engineering det
 
 ## Technical Stack
 
-| Area | Tools |
-|---|---|
-| **GenAI, Agents & NLP** | LangGraph, MCP SDK, Google Gemini, ChromaDB, pgvector, Sentence Transformers, TF-IDF & calibration |
-| **Machine Learning & Explainability** | Python, LightGBM, scikit-learn, SHAP (TreeSHAP), Pandas, NumPy |
-| **Backend, Databases & MLOps** | FastAPI, PostgreSQL, MySQL 8.0, Docker, GitHub Actions, Pytest |
-| **Apps, Visualization & Cloud** | Streamlit, Plotly, Power BI, AWS EC2, Parquet |
+<table>
+  <tr>
+    <td width="28%"><strong>GenAI, Agents &amp; NLP</strong></td>
+    <td><img src="assets/stack/langgraph.svg" alt="LangGraph" /> <img src="assets/stack/mcp-sdk.svg" alt="MCP SDK" /> <img src="assets/stack/google-gemini.svg" alt="Google Gemini" /> <img src="assets/stack/chromadb.svg" alt="ChromaDB" /> <img src="assets/stack/pgvector.svg" alt="pgvector" /> <img src="assets/stack/sentence-transformers.svg" alt="Sentence Transformers" /> <img src="assets/stack/tf-idf-calibration.svg" alt="TF-IDF &amp; calibration" /></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Machine Learning &amp; Explainability</strong></td>
+    <td><img src="assets/stack/python.svg" alt="Python" /> <img src="assets/stack/lightgbm.svg" alt="LightGBM" /> <img src="assets/stack/scikit-learn.svg" alt="scikit-learn" /> <img src="assets/stack/shap-treeshap.svg" alt="SHAP (TreeSHAP)" /> <img src="assets/stack/pandas.svg" alt="Pandas" /> <img src="assets/stack/numpy.svg" alt="NumPy" /></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Backend, Databases &amp; MLOps</strong></td>
+    <td><img src="assets/stack/fastapi.svg" alt="FastAPI" /> <img src="assets/stack/postgresql.svg" alt="PostgreSQL" /> <img src="assets/stack/mysql-8-0.svg" alt="MySQL 8.0" /> <img src="assets/stack/docker.svg" alt="Docker" /> <img src="assets/stack/github-actions.svg" alt="GitHub Actions" /> <img src="assets/stack/pytest.svg" alt="Pytest" /></td>
+  </tr>
+  <tr>
+    <td width="28%"><strong>Apps, Visualization &amp; Cloud</strong></td>
+    <td><img src="assets/stack/streamlit.svg" alt="Streamlit" /> <img src="assets/stack/plotly.svg" alt="Plotly" /> <img src="assets/stack/power-bi.svg" alt="Power BI" /> <img src="assets/stack/aws-ec2.svg" alt="AWS EC2" /> <img src="assets/stack/parquet.svg" alt="Parquet" /></td>
+  </tr>
+</table>
 
 ---
 
