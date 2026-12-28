@@ -29,7 +29,7 @@ Most AI demos show what a model can do. I spend my time on the harder question: 
 <br />
 
 <div align="center">
-  <img src="assets/proof.svg" alt="Of 100 CFPB complaints, 66 are routed correctly, 7 wrongly and 27 go to a person. FraudSentinel AI: 0.894 ROC-AUC. Beverage Demand ML: 36.2% lower RMSE than a naive forecast. Consumer Voice Agent: 14.3M reviews." width="100%" />
+  <img src="assets/key-results.svg" alt="FraudSentinel AI: 0.894 ROC-AUC on 590,540 payments. Beverage Demand ML: 36.2% lower RMSE than a naive forecast. Consumer Voice Agent: 14.3M Amazon reviews streamed." width="100%" />
 </div>
 
 ---

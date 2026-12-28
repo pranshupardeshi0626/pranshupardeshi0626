@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="FraudSentinel AI: 0.894 ROC-AUC on 590,540 payments. Beverage Demand ML: 36.2% lower RMSE than a naive forecast. Consumer Voice Agent: 14.3M Amazon reviews streamed."><rect x="1" y="1" width="1198" height="178" rx="18" fill="#0E1A1B" stroke="#2B4244" stroke-width="2"/><g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+<text x="48" y="72" fill="#F3F8F6" font-size="46" font-weight="700" letter-spacing="-1">0.894</text>
+<text x="48" y="110" fill="#F3F8F6" font-size="21">ROC-AUC, 590,540 payments</text>
+<text x="48" y="140" fill="#34D3A6" font-size="20" font-weight="600">FraudSentinel AI</text>
+<path d="M404 36V144" stroke="#2B4244" stroke-width="2"/>
+<text x="440" y="72" fill="#F3F8F6" font-size="46" font-weight="700" letter-spacing="-1">-36.2%</text>
+<text x="440" y="110" fill="#F3F8F6" font-size="21">RMSE vs naive forecast</text>
+<text x="440" y="140" fill="#34D3A6" font-size="20" font-weight="600">Beverage Demand ML</text>
+<path d="M796 36V144" stroke="#2B4244" stroke-width="2"/>
+<text x="832" y="72" fill="#F3F8F6" font-size="46" font-weight="700" letter-spacing="-1">14.3M</text>
+<text x="832" y="110" fill="#F3F8F6" font-size="21">Amazon reviews streamed</text>
+<text x="832" y="140" fill="#34D3A6" font-size="20" font-weight="600">Consumer Voice Agent</text>
+</g></svg>
